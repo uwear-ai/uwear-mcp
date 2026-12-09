@@ -1,7 +1,5 @@
 # Uwear MCP Server
 
-[![Uwear MCP connector](https://glama.ai/mcp/connectors/ai.uwear/uwear/badges/score.svg)](https://glama.ai/mcp/connectors/ai.uwear/uwear)
-
 Official remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **[Uwear](https://uwear.ai)** — AI fashion photography and visual production for clothing brands.
 
 Turn flat-lays, packshots, and ghost mannequins into consistent on-model catalog photos and short product videos directly from Claude, Claude Code, ChatGPT, Codex, Cursor, or VS Code.
@@ -42,10 +40,6 @@ Search for **Uwear** in the ChatGPT Plugin / Connector directory (or connect `ht
 - Run single looks or batch catalog shoots with automatic garment-accuracy QA checks
 - Generate short on-model product videos from approved stills
 - Inspect outputs, retry drifted garments, and export production assets
-
-## Inspect Tools Online
-
-Browse Uwear's MCP tool definitions, inspect endpoint health, and test the connector in the browser via the [Glama MCP connector listing](https://glama.ai/mcp/connectors/ai.uwear/uwear).
 
 ## Support & Security
 
