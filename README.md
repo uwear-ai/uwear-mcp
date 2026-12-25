@@ -2,6 +2,8 @@
 
 [![Uwear MCP connector](https://glama.ai/mcp/connectors/ai.uwear/uwear/badges/score.svg)](https://glama.ai/mcp/connectors/ai.uwear/uwear)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-uwear-ai-uwear-mcp-3513706e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-uwear-ai-uwear-mcp-3513706e)
+
 Official remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **[Uwear](https://uwear.ai)** — AI fashion photography and visual production for clothing brands.
 
 Turn flat-lays, packshots, and ghost mannequins into consistent on-model catalog photos and short product videos directly from Claude, Claude Code, ChatGPT, Codex, Cursor, or VS Code.
